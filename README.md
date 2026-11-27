@@ -23,7 +23,7 @@ own setup before relying on it.
 
 ### 1. Copy the proxy DLL
 
-Copy `idaclinuxffb.dll` from [the latest release](https://gitea.tendokyu.moe/snippet-pesky-clay/idac-ffb-proxy/releases) into the IDAC `AMDaemon` directory, next to `idachook.dll`:
+Copy `idaclinuxffb.dll` from [the latest release](https://github.com/avid-wind-revision/idac-ffb-proxy/releases) into the IDAC `AMDaemon` directory, next to `idachook.dll`:
 
 ```
 InitialDTheArcade/App/App/DAC/AMDaemon/idaclinuxffb.dll
